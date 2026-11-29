@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101827"><title>خمّن — تحدّي الذكاء</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--panel2:#18263c;--line:#293952;--ink:#f2f6ff;--muted:#9aabc4;--blue:#66a7ff;--cyan:#50dfd0;--gold:#ffd166;--red:#ff806f;--green:#5be0a0;--shadow:0 18px 50px #0005}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#1b3c62 0,transparent 48%),var(--bg);color:var(--ink);font-family:Cairo,system-ui,sans-serif;padding:24px 14px 40px}
+button,input{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:980px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--cyan));color:#071321;font-size:24px;font-weight:900;box-shadow:0 8px 24px #50dfd033}.brand h1{font-size:22px;margin:0;font-weight:900}.brand p{margin:0;color:var(--muted);font-size:12px}.auth-chip{font-size:13px;color:var(--muted);background:var(--panel);border:1px solid var(--line);padding:8px 12px;border-radius:999px}
+.layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.8fr);gap:16px}.panel{background:linear-gradient(160deg,#17243aee,#101a2bee);border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:var(--shadow)}.game-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.eyebrow{color:var(--cyan);font-size:12px;font-weight:800;letter-spacing:.4px}.game-head h2{margin:2px 0 0;font-size:25px}.mode{color:var(--muted);font-size:12px;background:var(--panel2);padding:7px 10px;border-radius:999px}.range{position:relative;height:38px;margin:25px 2px 2px}.track,.zone{position:absolute;top:15px;height:8px;border-radius:20px}.track{inset-inline:0;background:#34445d}.zone{right:0;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:width .25s,right .25s}.ends{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.message{text-align:center;padding:16px 0 14px;min-height:112px}.message strong{display:block;font-size:36px;font-weight:900}.message span{color:var(--muted);font-size:14px}.guess-row{display:flex;gap:9px}.guess-row input,.auth-form input{width:100%;min-width:0;border:1px solid var(--line);background:#0b1526;color:var(--ink);border-radius:14px;padding:12px 14px;outline:none}.guess-row input{font-size:25px;text-align:center;font-weight:800}.guess-row input:focus,.auth-form input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #66a7ff22}.primary{background:linear-gradient(110deg,var(--blue),var(--cyan));color:#071321;font-weight:900;padding:12px 22px;border-radius:14px;white-space:nowrap}.primary:disabled{opacity:.45;cursor:not-allowed}.history{display:flex;flex-wrap:wrap;gap:7px;min-height:36px;margin-top:16px}.chip{border:1px solid var(--line);color:var(--muted);border-radius:99px;padding:3px 11px;font-size:13px;font-weight:800}.chip.up{color:var(--red);border-color:#ff806f88}.chip.down{color:var(--blue);border-color:#66a7ff88}.chip.win{color:var(--green);border-color:#5be0a088}.game-foot{display:flex;justify-content:space-between;align-items:center;margin-top:16px;color:var(--muted);font-size:13px}.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);padding:8px 13px;border-radius:12px;font-weight:700}
+.side{display:flex;flex-direction:column;gap:16px}.profile{display:flex;align-items:center;gap:12px}.avatar{width:48px;height:48px;border-radius:16px;background:#263b59;display:grid;place-items:center;font-size:23px}.profile h3{margin:0;font-size:16px}.profile p{margin:0;color:var(--muted);font-size:12px}.level-row{display:flex;justify-content:space-between;align-items:center;margin:18px 0 8px;font-size:13px}.level{color:var(--gold);font-weight:900}.xpbar{height:10px;background:#293952;border-radius:20px;overflow:hidden}.xpfill{height:100%;width:0;background:linear-gradient(90deg,var(--gold),#ff9f43);border-radius:20px;transition:width .4s}.xp-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-top:7px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}.stat{background:#0d1728;border:1px solid #26364d;border-radius:14px;padding:10px 7px;text-align:center}.stat b{display:block;font-size:20px}.stat span{color:var(--muted);font-size:10px}.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.section-title h3{font-size:16px;margin:0}.section-title small{color:var(--muted)}.leader-list{display:flex;flex-direction:column;gap:8px}.leader{display:flex;align-items:center;gap:10px;background:#0d1728;border:1px solid #26364d;padding:9px 11px;border-radius:13px}.rank{width:25px;text-align:center;color:var(--gold);font-weight:900}.leader-name{flex:1;min-width:0;font-size:13px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.leader-xp{font-size:12px;color:var(--cyan);font-weight:900}.empty{color:var(--muted);font-size:12px;text-align:center;padding:14px 4px}.auth{max-width:460px;margin:30px auto}.auth h2{margin:0 0 4px}.auth p{color:var(--muted);font-size:13px;margin:0 0 18px}.auth-form{display:grid;gap:10px}.auth-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}.google{background:#f4f6fb;color:#1b2738;padding:11px;border-radius:13px;font-weight:800}.switch{background:none;color:var(--cyan);font-weight:800;margin-top:13px}.notice{font-size:12px;color:var(--muted);min-height:20px;margin-top:10px}.hidden{display:none!important}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#20334c;border:1px solid #3a5576;color:var(--ink);padding:10px 16px;border-radius:13px;box-shadow:var(--shadow);z-index:10;font-size:13px;max-width:90%;text-align:center}
+@media(max-width:760px){body{padding:16px 12px 30px}.layout{grid-template-columns:1fr}.panel{padding:18px;border-radius:20px}.top{margin-bottom:16px}.brand h1{font-size:19px}.game-head h2{font-size:22px}.message strong{font-size:32px}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="top"><div class="brand"><div class="logo">؟</div><div><h1>خَمِّن</h1><p>تحدّي الذكاء • اجمع XP وارتقِ بالمستوى</p></div></div><div class="auth-chip" id="topStatus">غير مسجّل</div></header>
+<section id="authView" class="panel auth"><h2 id="authTitle">أنشئ حسابك</h2><p>سجّل حتى نحفظ نقاطك ومستواك ونضيفك إلى لوحة الترتيب.</p><div class="auth-form"><input id="displayName" placeholder="اسم اللاعب" maxlength="20"><input id="email" type="email" placeholder="البريد الإلكتروني" autocomplete="email"><input id="password" type="password" placeholder="كلمة المرور" autocomplete="new-password"></div><div class="auth-actions"><button class="primary" id="emailAction">إنشاء حساب</button><button class="google" id="googleAction">Google</button></div><button class="switch" id="switchAuth">عندي حساب — تسجيل الدخول</button><div class="notice" id="authNotice" aria-live="polite"></div></section>
+<section id="appView" class="layout hidden">
+<div class="panel"><div class="game-head"><div><div class="eyebrow">التحدّي الحالي</div><h2>خمّن الرقم</h2></div><span class="mode">من 1 إلى 100</span></div><div class="range"><div class="track"></div><div class="zone" id="zone"></div></div><div class="ends"><span>100</span><span>1</span></div><div class="message" aria-live="polite"><strong id="mainMsg">ابدأ بأي رقم</strong><span id="hint">المنطقة المضيئة توضّح مجال الرقم</span></div><div class="guess-row"><input id="guessInput" type="number" inputmode="numeric" min="1" max="100" placeholder="؟" aria-label="اكتب تخمينك"><button class="primary" id="guessBtn">خمّن</button></div><div class="history" id="history"></div><div class="game-foot"><span>المحاولات: <b id="tries">0</b></span><button class="ghost" id="newGame">لعبة جديدة</button></div></div>
+<aside class="side"><div class="panel"><div class="profile"><div class="avatar">🏆</div><div><h3 id="playerName">اللاعب</h3><p id="playerEmail"></p></div><button class="ghost" id="logout" style="margin-right:auto;padding:6px 9px;font-size:11px">خروج</button></div><div class="level-row"><span class="level" id="levelName">المستوى 1 • مبتدئ</span><b id="xpTotal">0 XP</b></div><div class="xpbar"><div class="xpfill" id="xpFill"></div></div><div class="xp-meta"><span id="xpCurrent">0 XP</span><span id="xpNext">100 XP للمستوى التالي</span></div><div class="stats"><div class="stat"><b id="wins">0</b><span>انتصارات</span></div><div class="stat"><b id="games">0</b><span>ألعاب</span></div><div class="stat"><b id="best">—</b><span>أفضل محاولات</span></div></div></div>
+<div class="panel"><div class="section-title"><h3>🏅 لوحة الترتيب</h3><small>أفضل 10 لاعبين</small></div><div class="leader-list" id="leaderList"><div class="empty">جارٍ تحميل الترتيب…</div></div></div></aside></section>
+</div><div id="toast" class="toast hidden"></div>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script>
+// إعدادات Firebase تأتي من الملف firebase-config.js (انسخها من Firebase Console).
+const configured = typeof firebaseConfig !== 'undefined' && ['apiKey','authDomain','projectId','appId'].every(k => firebaseConfig[k] && !/^YOUR_/.test(firebaseConfig[k]));
+let auth=null, db=null, currentUser=null, profile=null, secret=0, tries=0, low=1, high=100, finished=false, authMode='signup', awardedThisRound=false;
+let unsubProfile=null, unsubLeader=null, pendingName=null, countPromise=null, gameCounted=false, roundId=0;
+const XP_WIN=40, XP_BONUS_MID=10, XP_BONUS_FAST=25; // 6-10 محاولات: +10 ، 5 أو أقل: +25
+const $=id=>document.getElementById(id);
+function toast(s){$('toast').textContent=s;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),3000)}
+function levelInfo(xp){let level=1,remain=xp,need=100;while(remain>=need){remain-=need;level++;need=Math.round(100+((level-1)*35));}return {level,remain,need};}
+function levelTitle(l){if(l<=5)return 'مبتدئ';if(l<=10)return 'متدرّب';if(l<=20)return 'محترف';if(l<=35)return 'خبير';if(l<=50)return 'أسطورة';return 'ملك التخمين';}
+function renderProfile(){if(!profile)return;const xp=profile.xp||0,li=levelInfo(xp);$('playerName').textContent=profile.displayName||currentUser.email.split('@')[0];$('playerEmail').textContent=currentUser.email||'';$('xpTotal').textContent=xp+' XP';$('levelName').textContent='المستوى '+li.level+' • '+levelTitle(li.level);$('xpCurrent').textContent=li.remain+' XP';$('xpNext').textContent=li.need+' XP للمستوى التالي';$('xpFill').style.width=(li.remain/li.need*100)+'%';$('wins').textContent=profile.wins||0;$('games').textContent=profile.gamesPlayed||0;$('best').textContent=profile.bestTries||'—';}
+function showApp(){ $('authView').classList.add('hidden');$('appView').classList.remove('hidden');$('topStatus').textContent=currentUser.email||'متصل'; }
+function showAuth(){ $('appView').classList.add('hidden');$('authView').classList.remove('hidden');$('topStatus').textContent='غير مسجّل'; }
+async function ensureProfile(user,name){
+  const ref=db.collection('players').doc(user.uid);
+  const snap=await ref.get();
+  if(snap.exists)return;
+  const ts=firebase.firestore.FieldValue.serverTimestamp();
+  const dn=String(name||user.displayName||(user.email||'').split('@')[0]||'لاعب').trim().slice(0,20)||'لاعب';
+  await ref.set({displayName:dn,xp:0,wins:0,gamesPlayed:0,bestTries:0,createdAt:ts,updatedAt:ts,lastWinAt:ts});
+}
+function watchProfile(){
+  if(unsubProfile)unsubProfile();
+  unsubProfile=db.collection('players').doc(currentUser.uid).onSnapshot(s=>{if(s.exists){profile=s.data();renderProfile();}},e=>toast('تعذّر تحديث بياناتك: '+e.message));
+}
+function friendlyError(e){const map={'auth/email-already-in-use':'هذا البريد مستخدم مسبقاً.','auth/invalid-email':'البريد الإلكتروني غير صحيح.','auth/weak-password':'كلمة المرور يجب أن تكون 6 أحرف على الأقل.','auth/user-not-found':'لا يوجد حساب بهذا البريد.','auth/wrong-password':'كلمة المرور غير صحيحة.','auth/invalid-credential':'البريد أو كلمة المرور غير صحيحة.','auth/popup-closed-by-user':'أُغلقت نافذة Google قبل إكمال الدخول.','auth/unauthorized-domain':'هذا النطاق غير مضاف في Authentication > Settings > Authorized domains.','auth/operation-not-allowed':'طريقة الدخول هذه غير مفعّلة في Firebase Console.','auth/too-many-requests':'محاولات كثيرة، حاول لاحقاً.','auth/network-request-failed':'تعذّر الاتصال بالإنترنت.','auth/popup-blocked':'المتصفح منع نافذة Google المنبثقة. جرّب السماح بالنوافذ المنبثقة.'};return map[e.code]||e.message;}
+async function authSubmit(){
+  if(!configured){$('authNotice').textContent='أولاً انسخ إعدادات Firebase إلى الملف firebase-config.js.';return;}
+  const email=$('email').value.trim(),password=$('password').value,name=$('displayName').value.trim();
+  if(!email||!password){$('authNotice').textContent='أدخل البريد وكلمة المرور.';return;}
+  if(authMode==='signup'&&!name){$('authNotice').textContent='اكتب اسم اللاعب.';return;}
+  $('emailAction').disabled=true;$('authNotice').textContent='جارٍ الاتصال…';
+  try{
+    if(authMode==='signup'){pendingName=name;const cred=await auth.createUserWithEmailAndPassword(email,password);await cred.user.updateProfile({displayName:name});}
+    else await auth.signInWithEmailAndPassword(email,password);
+    $('authNotice').textContent='';
+  }catch(e){pendingName=null;$('authNotice').textContent=friendlyError(e);}
+  finally{$('emailAction').disabled=false;}
+}
+async function googleSignIn(){
+  if(!configured){$('authNotice').textContent='أولاً انسخ إعدادات Firebase إلى الملف firebase-config.js.';return;}
+  try{await auth.signInWithPopup(new firebase.auth.GoogleAuthProvider());$('authNotice').textContent='';}
+  catch(e){if(e.code!=='auth/cancelled-popup-request')$('authNotice').textContent=friendlyError(e);}
+}
+function listenLeaderboard(){
+  if(unsubLeader)unsubLeader();
+  unsubLeader=db.collection('players').orderBy('xp','desc').limit(10).onSnapshot(s=>{
+    const el=$('leaderList');el.innerHTML='';
+    if(s.empty){el.innerHTML='<div class="empty">لا يوجد لاعبون بعد. كن أول المتصدرين!</div>';return;}
+    let i=0;
+    s.forEach(doc=>{i++;const p=doc.data(),row=document.createElement('div');row.className='leader';
+      const rank=document.createElement('span');rank.className='rank';rank.textContent=i===1?'🥇':i===2?'🥈':i===3?'🥉':i;
+      const nm=document.createElement('span');nm.className='leader-name';nm.textContent=(p.displayName||'لاعب')+(currentUser&&doc.id===currentUser.uid?' (أنت)':'');
+      if(currentUser&&doc.id===currentUser.uid)row.style.borderColor='var(--cyan)';
+      const xp=document.createElement('span');xp.className='leader-xp';xp.textContent=(p.xp||0)+' XP';
+      row.append(rank,nm,xp);el.appendChild(row);});
+  },e=>{$('leaderList').innerHTML='<div class="empty">تعذّر تحميل الترتيب. تأكد من نشر قواعد Firestore.</div>';});
+}
+function startGame(){secret=Math.floor(Math.random()*100)+1;tries=0;low=1;high=100;finished=false;awardedThisRound=false;roundId++;countPromise=null;gameCounted=false;$('history').innerHTML='';$('mainMsg').textContent='ابدأ بأي رقم';$('mainMsg').style.color='';$('hint').textContent='المنطقة المضيئة توضّح مجال الرقم';$('guessInput').value='';$('guessInput').disabled=false;$('guessBtn').disabled=false;draw();}
+function draw(){const right=(low-1)/99*100,width=(high-low)/99*100;$('zone').style.right=right+'%';$('zone').style.width=Math.max(width,1.5)+'%';$('tries').textContent=tries;}
+function addChip(n,cls){const c=document.createElement('span');c.className='chip '+cls;c.textContent=n;$('history').appendChild(c);}
+function heat(d){return d<=3?'حار جداً! قريب جداً':d<=10?'حار':d<=25?'دافئ':'بارد';}
+function guess(){if(finished)return;const g=Number($('guessInput').value);if(!Number.isInteger(g)||g<1||g>100){$('mainMsg').textContent='رقم غير صالح';$('hint').textContent='اكتب رقماً من 1 إلى 100';return;}tries++;if(tries===1)countPromise=countGame();const m=$('mainMsg');if(g===secret){finished=true;low=high=g;m.textContent='أحسنت! الرقم '+secret;m.style.color='var(--green)';$('hint').textContent='وصلت للرقم بـ '+tries+' محاولة';addChip(g,'win');$('guessInput').disabled=true;$('guessBtn').disabled=true;draw();awardWin();return;}if(g<secret){low=Math.max(low,g+1);m.textContent='أكبر';m.style.color='var(--red)';$('hint').textContent=heat(secret-g);addChip(g,'up');}else{high=Math.min(high,g-1);m.textContent='أصغر';m.style.color='var(--blue)';$('hint').textContent=heat(g-secret);addChip(g,'down');}$('guessInput').value='';draw();$('guessInput').focus();}
+async function countGame(){
+  const r=roundId;
+  try{
+    await db.collection('players').doc(currentUser.uid).update({gamesPlayed:firebase.firestore.FieldValue.increment(1),updatedAt:firebase.firestore.FieldValue.serverTimestamp()});
+    if(r===roundId)gameCounted=true;
+  }catch(e){if(r===roundId)gameCounted=false;}
+}
+async function awardWin(){
+  if(awardedThisRound)return;awardedThisRound=true;
+  const earned=XP_WIN+(tries<=5?XP_BONUS_FAST:tries<=10?XP_BONUS_MID:0),triesNow=tries;
+  try{
+    if(countPromise)await countPromise;
+    const addGame=!gameCounted,ref=db.collection('players').doc(currentUser.uid);
+    await db.runTransaction(async tx=>{
+      const p=(await tx.get(ref)).data(),oldBest=p.bestTries||0,ts=firebase.firestore.FieldValue.serverTimestamp();
+      tx.update(ref,{xp:(p.xp||0)+earned,wins:(p.wins||0)+1,gamesPlayed:(p.gamesPlayed||0)+(addGame?1:0),bestTries:oldBest?Math.min(oldBest,triesNow):triesNow,updatedAt:ts,lastWinAt:ts});
+    });
+    toast('فزت! حصلت على +'+earned+' XP');
+  }catch(e){toast('فزت، لكن تعذّر حفظ XP: '+e.message);}
+}
+$('emailAction').addEventListener('click',authSubmit);$('googleAction').addEventListener('click',googleSignIn);$('switchAuth').addEventListener('click',()=>{authMode=authMode==='signup'?'login':'signup';$('authTitle').textContent=authMode==='signup'?'أنشئ حسابك':'مرحباً بعودتك';$('emailAction').textContent=authMode==='signup'?'إنشاء حساب':'تسجيل الدخول';$('displayName').classList.toggle('hidden',authMode==='login');$('password').autocomplete=authMode==='signup'?'new-password':'current-password';$('switchAuth').textContent=authMode==='signup'?'عندي حساب — تسجيل الدخول':'ما عندي حساب — إنشاء حساب';$('authNotice').textContent='';});$('guessBtn').addEventListener('click',guess);$('guessInput').addEventListener('keydown',e=>{if(e.key==='Enter')guess();});$('newGame').addEventListener('click',startGame);$('logout').addEventListener('click',()=>auth.signOut());
+if(configured){
+  firebase.initializeApp(firebaseConfig);auth=firebase.auth();db=firebase.firestore();
+  auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL).catch(()=>{}); // يبقى الدخول محفوظاً بعد تحديث الصفحة
+  auth.onAuthStateChanged(async user=>{
+    if(unsubProfile){unsubProfile();unsubProfile=null;}
+    if(unsubLeader){unsubLeader();unsubLeader=null;}
+    if(!user){currentUser=null;profile=null;$('password').value='';showAuth();return;}
+    currentUser=user;
+    try{
+      await ensureProfile(user,pendingName);pendingName=null;
+      watchProfile();listenLeaderboard();showApp();startGame();
+    }catch(e){
+      $('authNotice').textContent='تعذّر تحميل حسابك: '+e.message+' — تأكد من نشر قواعد Firestore.';
+      await auth.signOut();
+    }
+  });
+}else{$('authNotice').textContent='الخطوة التالية: انسخ إعدادات Firebase Web App إلى الملف firebase-config.js.';}
+</script></body></html>
