@@ -12,6 +12,8 @@ button,input{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:980px;m
 .side{display:flex;flex-direction:column;gap:16px}.profile{display:flex;align-items:center;gap:12px}.avatar{width:48px;height:48px;border-radius:16px;background:#263b59;display:grid;place-items:center;font-size:23px}.profile h3{margin:0;font-size:16px}.profile p{margin:0;color:var(--muted);font-size:12px}.level-row{display:flex;justify-content:space-between;align-items:center;margin:18px 0 8px;font-size:13px}.level{color:var(--gold);font-weight:900}.xpbar{height:10px;background:#293952;border-radius:20px;overflow:hidden}.xpfill{height:100%;width:0;background:linear-gradient(90deg,var(--gold),#ff9f43);border-radius:20px;transition:width .4s}.xp-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:11px;margin-top:7px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}.stat{background:#0d1728;border:1px solid #26364d;border-radius:14px;padding:10px 7px;text-align:center}.stat b{display:block;font-size:20px}.stat span{color:var(--muted);font-size:10px}.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.section-title h3{font-size:16px;margin:0}.section-title small{color:var(--muted)}.leader-list{display:flex;flex-direction:column;gap:8px}.leader{display:flex;align-items:center;gap:10px;background:#0d1728;border:1px solid #26364d;padding:9px 11px;border-radius:13px}.rank{width:25px;text-align:center;color:var(--gold);font-weight:900}.leader-name{flex:1;min-width:0;font-size:13px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.leader-xp{font-size:12px;color:var(--cyan);font-weight:900}.empty{color:var(--muted);font-size:12px;text-align:center;padding:14px 4px}.auth{max-width:460px;margin:30px auto}.auth h2{margin:0 0 4px}.auth p{color:var(--muted);font-size:13px;margin:0 0 18px}.auth-form{display:grid;gap:10px}.auth-actions{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}.google{background:#f4f6fb;color:#1b2738;padding:11px;border-radius:13px;font-weight:800}.switch{background:none;color:var(--cyan);font-weight:800;margin-top:13px}.notice{font-size:12px;color:var(--muted);min-height:20px;margin-top:10px}.hidden{display:none!important}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#20334c;border:1px solid #3a5576;color:var(--ink);padding:10px 16px;border-radius:13px;box-shadow:var(--shadow);z-index:10;font-size:13px;max-width:90%;text-align:center}
 @media(max-width:760px){body{padding:16px 12px 30px}.layout{grid-template-columns:1fr}.panel{padding:18px;border-radius:20px}.top{margin-bottom:16px}.brand h1{font-size:19px}.game-head h2{font-size:22px}.message strong{font-size:32px}}
 .idbox{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#0d1728;border:1px solid #26364d;border-radius:14px;padding:10px 12px;margin-bottom:12px}.idbox b{font-size:22px;letter-spacing:3px;color:var(--cyan);font-family:monospace;direction:ltr}.add-row{display:flex;gap:8px;margin-bottom:6px}.add-row input{flex:1;min-width:0;border:1px solid var(--line);background:#0b1526;color:var(--ink);border-radius:12px;padding:10px 12px;outline:none;text-transform:uppercase;letter-spacing:2px;text-align:center;direction:ltr}.add-row input:focus{border-color:var(--blue)}.add-row .primary{padding:10px 18px}.fgroup{margin-top:12px;color:var(--muted);font-size:12px;font-weight:800}.frow{display:flex;align-items:center;gap:8px;background:#0d1728;border:1px solid #26364d;padding:8px 10px;border-radius:13px;margin-top:7px}.frow .fname{flex:1;min-width:0;font-size:13px;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.frow small{color:var(--muted);font-size:11px;direction:ltr;letter-spacing:1px}.mini{padding:5px 10px;border-radius:10px;font-size:12px;font-weight:800}.mini.ok{background:var(--green);color:#06150d}.mini.no{background:transparent;border:1px solid var(--line);color:var(--ink)}
+.chat{position:fixed;inset:0;z-index:20;background:var(--bg);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top)}.chat-head{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--panel)}.chat-head h3{margin:0;flex:1;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chat-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}.bubble{max-width:78%;padding:8px 12px;border-radius:14px;font-size:14px;line-height:1.5;word-break:break-word}.bubble small{display:block;font-size:10px;opacity:.65;margin-top:2px}.bubble.me{align-self:flex-start;background:linear-gradient(110deg,var(--blue),var(--cyan));color:#071321}.bubble.them{align-self:flex-end;background:var(--panel2);border:1px solid var(--line)}.chat-form{display:flex;gap:8px;padding:10px 12px;padding-bottom:calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:var(--panel)}.chat-form input{flex:1;min-width:0;border:1px solid var(--line);background:#0b1526;color:var(--ink);border-radius:14px;padding:11px 14px;outline:none;font-size:15px}.chat-form input:focus{border-color:var(--blue)}
+.mbody{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:12px}.minfo{text-align:center;color:var(--muted);font-size:14px;line-height:1.7}.mbox{background:linear-gradient(160deg,#17243aee,#101a2bee);border:1px solid var(--line);border-radius:18px;padding:16px}.mbox h4{margin:0 0 8px;font-size:15px}.mrow{display:flex;gap:8px}.mrow input{flex:1;min-width:0;border:1px solid var(--line);background:#0b1526;color:var(--ink);border-radius:14px;padding:12px;outline:none;font-size:18px;text-align:center}.mrow input:focus{border-color:var(--blue)}.mrow button{padding:10px 18px}.mscore{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:800}.mtimer{color:var(--gold)}.mhist{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.mbig{font-size:30px;font-weight:900;text-align:center;margin:8px 0}#chatView{z-index:30}
 </style>
 </head>
 <body><div class="wrap">
@@ -20,9 +22,19 @@ button,input{font:inherit}button{cursor:pointer;border:0}.wrap{max-width:980px;m
 <section id="appView" class="layout hidden">
 <div class="panel"><div class="game-head"><div><div class="eyebrow">التحدّي الحالي</div><h2>خمّن الرقم</h2></div><span class="mode">من 1 إلى 100</span></div><div class="range"><div class="track"></div><div class="zone" id="zone"></div></div><div class="ends"><span>100</span><span>1</span></div><div class="message" aria-live="polite"><strong id="mainMsg">ابدأ بأي رقم</strong><span id="hint">المنطقة المضيئة توضّح مجال الرقم</span></div><div class="guess-row"><input id="guessInput" type="number" inputmode="numeric" min="1" max="100" placeholder="؟" aria-label="اكتب تخمينك"><button class="primary" id="guessBtn">خمّن</button></div><div class="history" id="history"></div><div class="game-foot"><span>المحاولات: <b id="tries">0</b></span><button class="ghost" id="newGame">لعبة جديدة</button></div></div>
 <aside class="side"><div class="panel"><div class="profile"><div class="avatar">🏆</div><div><h3 id="playerName">اللاعب</h3><p id="playerEmail"></p></div><button class="ghost" id="logout" style="margin-right:auto;padding:6px 9px;font-size:11px">خروج</button></div><div class="level-row"><span class="level" id="levelName">المستوى 1 • مبتدئ</span><b id="xpTotal">0 XP</b></div><div class="xpbar"><div class="xpfill" id="xpFill"></div></div><div class="xp-meta"><span id="xpCurrent">0 XP</span><span id="xpNext">100 XP للمستوى التالي</span></div><div class="stats"><div class="stat"><b id="wins">0</b><span>انتصارات</span></div><div class="stat"><b id="games">0</b><span>ألعاب</span></div><div class="stat"><b id="best">—</b><span>أفضل محاولات</span></div></div></div>
-<div class="panel" id="friendsPanel"><div class="section-title"><h3>👥 الأصدقاء</h3><small>معرّفك</small></div><div class="idbox"><b id="myId">…</b><button class="ghost" id="copyId">نسخ</button></div><div class="add-row"><input id="friendIdInput" placeholder="معرّف صديقك" maxlength="6" autocapitalize="characters" autocomplete="off" spellcheck="false"><button class="primary" id="addFriendBtn">أضف</button></div><div id="friendsBox"><div class="empty">جارٍ التحميل…</div></div></div>
+<div class="panel" id="friendsPanel"><div class="section-title"><h3>👥 الأصدقاء</h3><small>معرّفك</small></div><div class="idbox"><b id="myId">…</b><button class="ghost" id="copyId">نسخ</button></div><div class="add-row"><input id="friendIdInput" placeholder="معرّف صديقك" maxlength="6" autocapitalize="characters" autocomplete="off" spellcheck="false"><button class="primary" id="addFriendBtn">أضف</button></div><div id="matchBanner" class="frow hidden"><span class="fname">⚔️ عندك مباراة جارية</span><button class="mini ok" id="mOpen">فتح</button></div><div id="friendsBox"><div class="empty">جارٍ التحميل…</div></div></div>
 <div class="panel"><div class="section-title"><h3>🏅 لوحة الترتيب</h3><small>أفضل 10 لاعبين</small></div><div class="leader-list" id="leaderList"><div class="empty">جارٍ تحميل الترتيب…</div></div></div></aside></section>
-</div><div id="toast" class="toast hidden"></div>
+</div><div id="matchView" class="chat hidden"><div class="chat-head"><button class="ghost" id="mHide">إخفاء</button><h3 id="mTitle">⚔️ مباراة</h3><button class="ghost" id="mChat">💬</button><button class="ghost" id="mLeave">انسحاب</button></div><div class="mbody"><div id="mInfo" class="minfo"></div>
+<div id="mInvite" class="mbox hidden"><h4 id="mInvTitle"></h4><div class="mrow"><button class="primary" id="mAccept">قبول</button><button class="ghost" id="mDecline">رفض</button></div></div>
+<div id="mSetup" class="mbox hidden"><h4>اختر رقمك السري (من 1 إلى 100)</h4><div class="minfo">لا تخبر خصمك به! هو سيحاول يخمّنه.</div><div class="mrow"><input id="mSecret" type="number" inputmode="numeric" min="1" max="100" placeholder="؟"><button class="primary" id="mSecretBtn">تأكيد</button></div></div>
+<div id="mPlay" class="hidden"><div class="mscore"><span id="mTurn"></span><span class="mtimer" id="mTimer"></span></div>
+<div class="mbox" style="margin-top:10px"><h4>خمّن رقم خصمك</h4><div class="minfo" id="mRange"></div><div class="mrow"><input id="mGuess" type="number" inputmode="numeric" min="1" max="100" placeholder="؟"><button class="primary" id="mGuessBtn">خمّن</button></div><div class="mhist" id="mHist"></div></div>
+<div class="mbox" style="margin-top:10px"><h4>تخمينات خصمك لرقمك</h4><div class="mhist" id="mOppHist"></div></div>
+<button class="ghost hidden" id="mForfeit" style="margin-top:10px;width:100%">الخصم لا يرد — إنهاء المباراة والفوز</button></div>
+<div id="mEnd" class="mbox hidden"><div class="mbig" id="mEndTitle"></div><div class="minfo" id="mEndNums"></div><div class="minfo" id="mEndWarn"></div><button class="primary" id="mClose" style="width:100%;margin-top:10px">إغلاق</button></div>
+</div></div>
+<div id="chatView" class="chat hidden"><div class="chat-head"><button class="ghost" id="chatClose">رجوع</button><h3 id="chatTitle">دردشة</h3></div><div class="chat-msgs" id="chatMsgs"></div><div class="chat-form"><input id="chatInput" maxlength="300" placeholder="اكتب رسالة…" autocomplete="off"><button class="primary" id="chatSend">إرسال</button></div></div>
+<div id="toast" class="toast hidden"></div>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script src="firebase-config.js"></script>
 <script>
@@ -142,7 +154,7 @@ function watchFriends(){
   if(unsubFriends)unsubFriends();
   unsubFriends=db.collection('friendships').where('users','array-contains',currentUser.uid).onSnapshot(s=>{
     friendDocs=s.docs.map(d=>Object.assign({id:d.id},d.data()));
-    renderFriends();
+    syncMatch();renderFriends();
   },e=>{$('friendsBox').innerHTML='';$('friendsBox').appendChild(el('div','empty','تعذّر تحميل الأصدقاء. تأكد من نشر قواعد Firestore الجديدة.'));});
 }
 async function renderFriends(){
@@ -155,7 +167,7 @@ async function renderFriends(){
   friendDocs.forEach((f,i)=>{const r={f:f,p:people[i]};if(f.status==='accepted')fr.push(r);else if(f.requestedBy===me)sent.push(r);else inc.push(r);});
   const group=(title,rows,build)=>{if(!rows.length)return;box.appendChild(el('div','fgroup',title));rows.forEach(r=>box.appendChild(build(r)));};
   group('طلبات الصداقة',inc,r=>{const row=el('div','frow');const ok=el('button','mini ok','قبول');ok.onclick=()=>acceptFriend(r.f.id);const no=el('button','mini no','رفض');no.onclick=()=>removeFriend(r.f.id);row.append(el('span','fname',r.p.name),el('small',null,r.p.pid),ok,no);return row;});
-  group('الأصدقاء',fr,r=>{const row=el('div','frow');const rm=el('button','mini no','حذف');rm.onclick=()=>{if(confirm('حذف '+r.p.name+' من أصدقائك؟'))removeFriend(r.f.id);};row.append(el('span','fname',r.p.name),el('small',null,r.p.pid),rm);return row;});
+  group('الأصدقاء',fr,r=>{const row=el('div','frow');const bt=el('button','mini ok','⚔️');bt.onclick=()=>inviteFriend(r.f);const ch=el('button','mini ok','💬');ch.onclick=()=>openChat(r.f.id,r.p.name);const rm=el('button','mini no','حذف');rm.onclick=()=>{if(confirm('حذف '+r.p.name+' من أصدقائك؟'))removeFriend(r.f.id);};row.append(el('span','fname',r.p.name),el('small',null,r.p.pid),bt,ch,rm);return row;});
   group('طلبات مرسلة',sent,r=>{const row=el('div','frow');const c=el('button','mini no','إلغاء');c.onclick=()=>removeFriend(r.f.id);row.append(el('span','fname',r.p.name),el('small',null,'بانتظار القبول'),c);return row;});
 }
 async function sendFriendRequest(){
@@ -191,6 +203,272 @@ async function copyMyId(){
   const id=profile&&profile.playerId;if(!id){toast('المعرّف لم يُنشأ بعد.');return;}
   try{await navigator.clipboard.writeText(id);toast('تم نسخ معرّفك: '+id);}catch(e){toast('معرّفك: '+id);}
 }
+// ===== الدردشة =====
+let unsubChat=null, chatCol=null, lastSend=0;
+function fmtTime(ts){if(!ts||!ts.toDate)return '…';const d=ts.toDate();return d.getHours().toString().padStart(2,'0')+':'+d.getMinutes().toString().padStart(2,'0');}
+function openChat(fid,title){openChatCol(db.collection('friendships').doc(fid).collection('messages'),title);}
+function openChatCol(col,title){
+  closeChat();
+  chatCol=col;
+  $('chatTitle').textContent=title;$('chatMsgs').innerHTML='';$('chatView').classList.remove('hidden');
+  unsubChat=chatCol.orderBy('createdAt','desc').limit(50).onSnapshot(s=>{
+    const box=$('chatMsgs');box.innerHTML='';
+    if(s.empty){box.appendChild(el('div','empty','ابدأ المحادثة… 👋'));return;}
+    s.docs.slice().reverse().forEach(d=>{
+      const m=d.data(),b=el('div','bubble '+(m.from===currentUser.uid?'me':'them'),m.text);
+      b.appendChild(el('small',null,fmtTime(m.createdAt)));box.appendChild(b);
+    });
+    box.scrollTop=box.scrollHeight;
+  },e=>{$('chatMsgs').innerHTML='';$('chatMsgs').appendChild(el('div','empty','تعذّر تحميل الرسائل. تأكد من نشر قواعد Firestore الجديدة.'));});
+  setTimeout(()=>$('chatInput').focus(),100);
+}
+function closeChat(){if(unsubChat){unsubChat();unsubChat=null;}chatCol=null;$('chatView').classList.add('hidden');}
+async function sendChat(){
+  const inp=$('chatInput'),text=inp.value.trim();
+  if(!text||!chatCol)return;
+  if(Date.now()-lastSend<800){toast('اهدأ قليلاً 🙂');return;}
+  lastSend=Date.now();inp.value='';
+  try{await chatCol.add({from:currentUser.uid,text:text.slice(0,300),createdAt:firebase.firestore.FieldValue.serverTimestamp()});}
+  catch(e){inp.value=text;toast('تعذّر الإرسال: '+e.message);}
+}
+$('chatClose').addEventListener('click',closeChat);
+$('chatSend').addEventListener('click',sendChat);
+$('chatInput').addEventListener('keydown',e=>{if(e.key==='Enter')sendChat();});
+// ===== مباراة أونلاين =====
+const TURN_MS=30000;
+let curMatch=null,curMatchId=null,curFid=null,unsubMatch=null,unsubMoves=null,moves=[],mySecret=null,timerInt=null,answering={},dismissed={},revealed=false,starting=false,skipBusy=false;
+const ts=()=>firebase.firestore.FieldValue.serverTimestamp();
+const dl=()=>firebase.firestore.Timestamp.fromMillis(Date.now()+TURN_MS);
+const myKey=()=>curMatch.p1===currentUser.uid?'1':'2';
+const oppUid=()=>curMatch.p1===currentUser.uid?curMatch.p2:curMatch.p1;
+const nameOf=u=>(peopleCache[u]||{name:'خصمك'}).name;
+
+// منطق الجولات: gk = من خمّن للتو ('1' أو '2')، hit = هل أصاب
+function stepMatch(m,gk,hit){
+  const mk='m'+gk,fk='f'+gk,k=m[mk]+1,patch={};
+  patch[mk]=k;if(hit)patch[fk]=k;
+  const f1=gk==='1'&&hit?k:m.f1,f2=gk==='2'&&hit?k:m.f2;
+  let winner=null;
+  if(gk==='2'){
+    if(f1>0&&f2>0)winner='draw';
+    else if(f1>0)winner=m.p1;
+    else if(f2>0)winner=m.p2;
+    else if(k>=15)winner='draw';
+  }
+  if(winner){patch.winner=winner;patch.status='finished';}
+  else patch.turn=gk==='1'?m.p2:m.p1;
+  return patch;
+}
+
+function syncMatch(){
+  const mine=friendDocs.find(f=>f.matchId&&f.matchId===curMatchId)||friendDocs.find(f=>f.matchId&&!dismissed[f.matchId]);
+  if(mine){if(mine.matchId!==curMatchId)openMatch(mine.matchId,mine.id);}
+  else if(curMatchId&&!(curMatch&&['finished','declined'].includes(curMatch.status)))closeMatch();
+}
+
+async function inviteFriend(f){
+  if(curMatchId||friendDocs.some(x=>x.matchId&&!dismissed[x.matchId])){toast('عندك مباراة جارية أو غير مغلقة.');return;}
+  if(f.matchId){toast('بينكم مباراة غير مغلقة. اغلقها أولاً.');return;}
+  const me=currentUser.uid,other=f.users.find(u=>u!==me);
+  const mref=db.collection('matches').doc(),fref=db.collection('friendships').doc(f.id),t=ts();
+  const b=db.batch();
+  b.set(mref,{p1:me,p2:other,status:'invited',ready1:false,ready2:false,turn:me,m1:0,m2:0,f1:0,f2:0,winner:null,deadline:null,createdAt:t,updatedAt:t});
+  b.update(fref,{matchId:mref.id,updatedAt:t});
+  try{await b.commit();toast('أُرسلت الدعوة ⚔️');}catch(e){toast('تعذّر إرسال الدعوة: '+e.message);}
+}
+
+async function openMatch(mid,fid){
+  closeMatch();
+  curMatchId=mid;curFid=fid;curMatch=null;moves=[];mySecret=null;answering={};revealed=false;
+  const mref=db.collection('matches').doc(mid);
+  try{const s=await mref.collection('secrets').doc(currentUser.uid).get();if(s.exists)mySecret=s.data().value;}catch(e){}
+  if(curMatchId!==mid)return;
+  unsubMatch=mref.onSnapshot(s=>{if(s.exists){curMatch=s.data();onMatch();}},e=>toast('تعذّر تحميل المباراة: '+e.message));
+  unsubMoves=mref.collection('moves').orderBy('createdAt','asc').onSnapshot(s=>{moves=s.docs.map(d=>Object.assign({id:d.id},d.data()));if(curMatch){renderMatch();autoAnswer();}},()=>{});
+  $('matchView').classList.remove('hidden');$('matchBanner').classList.add('hidden');
+  if(!timerInt)timerInt=setInterval(tick,500);
+}
+function closeMatch(){
+  if(unsubMatch){unsubMatch();unsubMatch=null;}
+  if(unsubMoves){unsubMoves();unsubMoves=null;}
+  if(timerInt){clearInterval(timerInt);timerInt=null;}
+  curMatch=null;curMatchId=null;curFid=null;moves=[];mySecret=null;
+  $('matchView').classList.add('hidden');$('matchBanner').classList.add('hidden');
+}
+async function finishClose(){
+  const mid=curMatchId,fid=curFid;dismissed[mid]=true;
+  const f=friendDocs.find(x=>x.id===fid);
+  closeChat();closeMatch();
+  try{if(f&&f.matchId===mid)await db.collection('friendships').doc(fid).update({matchId:null,updatedAt:ts()});}catch(e){}
+}
+
+function onMatch(){
+  const m=curMatch,k=myKey();
+  if(m.status==='setup'&&m.ready1&&m.ready2&&!starting){starting=true;startPlaying().finally(()=>{starting=false;});}
+  if(m.status==='finished'&&mySecret!=null&&m['s'+k]==null&&!revealed){
+    revealed=true;const u={};u['s'+k]=mySecret;u.updatedAt=ts();
+    db.collection('matches').doc(curMatchId).update(u).catch(()=>{revealed=false;});
+  }
+  renderMatch();autoAnswer();
+}
+async function startPlaying(){
+  const mref=db.collection('matches').doc(curMatchId);
+  try{await db.runTransaction(async tx=>{
+    const m=(await tx.get(mref)).data();
+    if(m.status!=='setup'||!m.ready1||!m.ready2)return;
+    tx.update(mref,{status:'playing',turn:m.p1,deadline:dl(),updatedAt:ts()});
+  });}catch(e){}
+}
+
+function show(id,on){$(id).classList.toggle('hidden',!on);}
+function renderMatch(){
+  const m=curMatch;if(!m)return;
+  const me=currentUser.uid,opp=oppUid();
+  person(opp).then(p=>{if(curMatch)$('mTitle').textContent='⚔️ ضد '+p.name;});
+  ['mInvite','mSetup','mPlay','mEnd'].forEach(id=>show(id,false));
+  $('mInfo').textContent='';
+  const st=m.status;
+  if(st==='invited'){
+    if(m.p2===me){show('mInvite',true);$('mInvTitle').textContent='دعاك '+nameOf(opp)+' لمباراة تخمين. تلعب؟';}
+    else if(mySecret==null){show('mSetup',true);$('mInfo').textContent='اختر رقمك السري الآن، ثم ننتظر قبول خصمك.';}
+    else $('mInfo').textContent='بانتظار قبول خصمك للدعوة… ⏳';
+  }else if(st==='setup'){
+    if(mySecret==null)show('mSetup',true);else $('mInfo').textContent='بانتظار خصمك يختار رقمه السري… ⏳';
+  }else if(st==='playing'){show('mPlay',true);renderPlay();}
+  else{show('mEnd',true);renderEnd();}
+}
+const RES_TXT={up:'أكبر ⬆️',down:'أصغر ⬇️',hit:'صح ✅'};
+const RES_CLS={up:'up',down:'down',hit:'win'};
+function chips(box,list){
+  box.innerHTML='';
+  list.forEach(v=>box.appendChild(el('span','chip '+(v.result?RES_CLS[v.result]:''),v.guess+' · '+(v.result?RES_TXT[v.result]:'…'))));
+  if(!list.length)box.appendChild(el('span','minfo','لا شيء بعد'));
+}
+function renderPlay(){
+  const m=curMatch,me=currentUser.uid;
+  const mine=moves.filter(v=>v.by===me),theirs=moves.filter(v=>v.by!==me);
+  let low=1,high=100;
+  mine.forEach(v=>{if(v.result==='up')low=Math.max(low,v.guess+1);else if(v.result==='down')high=Math.min(high,v.guess-1);});
+  $('mRange').textContent='المجال الممكن: '+low+' — '+high+' · محاولتك رقم '+(mine.length+1);
+  chips($('mHist'),mine);chips($('mOppHist'),theirs);
+  const pendMine=mine.find(v=>v.result==null);
+  const myTurn=m.turn===me&&!pendMine;
+  $('mTurn').textContent=pendMine?'بانتظار ردّ خصمك…':(m.turn===me?'🟢 دورك':'⏳ دور خصمك');
+  $('mGuess').disabled=!myTurn;$('mGuessBtn').disabled=!myTurn;
+  const old=pendMine&&pendMine.createdAt&&pendMine.createdAt.toMillis&&(Date.now()-pendMine.createdAt.toMillis()>45000);
+  show('mForfeit',!!old);
+}
+function renderEnd(){
+  const m=curMatch,me=currentUser.uid,ok=myKey()==='1'?'2':'1';
+  let title;
+  if(m.status==='declined')title='أُلغيت المباراة';
+  else if(m.winner==='draw')title='تعادل 🤝';
+  else if(m.winner===me)title='فزت 🏆';
+  else title='خسرت 😅';
+  $('mEndTitle').textContent=title;
+  const theirs=m['s'+ok];
+  $('mEndNums').textContent=m.status==='declined'?'':'رقمك: '+(mySecret!=null?mySecret:'—')+' · رقم خصمك: '+(theirs!=null?theirs:'…');
+  let warn='';
+  if(theirs!=null){
+    const bad=moves.filter(v=>v.by===me&&v.result&&v.result!==(v.guess===theirs?'hit':(v.guess<theirs?'up':'down')));
+    if(bad.length)warn='⚠️ خصمك أعطاك إجابة غير صحيحة في '+bad.length+' من تخميناتك.';
+  }
+  $('mEndWarn').textContent=warn;
+}
+
+async function confirmSecret(){
+  const v=Number($('mSecret').value);
+  if(!Number.isInteger(v)||v<1||v>100){toast('اكتب رقماً من 1 إلى 100');return;}
+  const k=myKey(),mref=db.collection('matches').doc(curMatchId);
+  try{
+    await mref.collection('secrets').doc(currentUser.uid).set({value:v});
+    mySecret=v;$('mSecret').value='';
+    const u={updatedAt:ts()};u['ready'+k]=true;
+    await mref.update(u);
+  }catch(e){toast('تعذّر حفظ الرقم: '+e.message);}
+}
+async function acceptInvite(){
+  try{await db.collection('matches').doc(curMatchId).update({status:'setup',updatedAt:ts()});}
+  catch(e){toast('تعذّر القبول: '+e.message);}
+}
+async function cancelInvite(){
+  const mref=db.collection('matches').doc(curMatchId),fref=db.collection('friendships').doc(curFid);
+  const b=db.batch();b.update(mref,{status:'declined',updatedAt:ts()});b.update(fref,{matchId:null,updatedAt:ts()});
+  try{await b.commit();}catch(e){toast('تعذّر التنفيذ: '+e.message);}
+}
+async function leaveMatch(){
+  if(!curMatch)return;
+  const st=curMatch.status;
+  if(st==='finished'||st==='declined'){finishClose();return;}
+  if(st==='invited'){cancelInvite();return;}
+  if(!confirm('تنسحب من المباراة؟ تُحسب خسارة.'))return;
+  try{await db.collection('matches').doc(curMatchId).update({status:'finished',winner:oppUid(),updatedAt:ts()});}
+  catch(e){toast('تعذّر الانسحاب: '+e.message);}
+}
+async function forfeitWin(){
+  try{await db.collection('matches').doc(curMatchId).update({status:'finished',winner:currentUser.uid,updatedAt:ts()});}
+  catch(e){toast('تعذّر التنفيذ: '+e.message);}
+}
+async function submitMatchGuess(){
+  const g=Number($('mGuess').value);
+  if(!Number.isInteger(g)||g<1||g>100){toast('اكتب رقماً من 1 إلى 100');return;}
+  const me=currentUser.uid;
+  if(!curMatch||curMatch.status!=='playing'||curMatch.turn!==me||moves.some(v=>v.by===me&&v.result==null))return;
+  $('mGuess').value='';
+  try{await db.collection('matches').doc(curMatchId).collection('moves').add({by:me,guess:g,result:null,createdAt:ts()});}
+  catch(e){toast('تعذّر الإرسال: '+e.message);}
+}
+
+function autoAnswer(){
+  if(!curMatch||curMatch.status!=='playing'||mySecret==null)return;
+  moves.forEach(v=>{if(v.by!==currentUser.uid&&v.result==null&&!answering[v.id]){answering[v.id]=true;answerMove(v);}});
+}
+async function answerMove(v){
+  const mref=db.collection('matches').doc(curMatchId),vref=mref.collection('moves').doc(v.id),secret=mySecret;
+  try{await db.runTransaction(async tx=>{
+    const ms=await tx.get(mref),vs=await tx.get(vref);
+    const m=ms.data(),mv=vs.data();
+    if(m.status!=='playing'||mv.result!=null)return;
+    const res=mv.guess===secret?'hit':(mv.guess<secret?'up':'down');
+    const patch=stepMatch(m,m.p1===mv.by?'1':'2',res==='hit');
+    patch.updatedAt=ts();if(patch.status!=='finished')patch.deadline=dl();
+    tx.update(vref,{result:res});tx.update(mref,patch);
+  });}catch(e){setTimeout(()=>{delete answering[v.id];},3000);}
+}
+
+function tick(){
+  if(!curMatch||curMatch.status!=='playing'||!curMatch.deadline||!curMatch.deadline.toMillis)return;
+  const left=curMatch.deadline.toMillis()-Date.now();
+  $('mTimer').textContent=left>0?Math.ceil(left/1000)+' ث':'انتهى الوقت';
+  if(left<-1500)timeoutSkip();
+}
+async function timeoutSkip(){
+  if(skipBusy||!curMatch||curMatch.status!=='playing')return;
+  if(moves.some(v=>v.result==null))return;
+  skipBusy=true;
+  const exp=curMatch.deadline.toMillis(),mref=db.collection('matches').doc(curMatchId);
+  try{await db.runTransaction(async tx=>{
+    const m=(await tx.get(mref)).data();
+    if(m.status!=='playing'||!m.deadline||m.deadline.toMillis()!==exp)return;
+    const patch=stepMatch(m,m.turn===m.p1?'1':'2',false);
+    patch.updatedAt=ts();if(patch.status!=='finished')patch.deadline=dl();
+    tx.update(mref,patch);
+  });}catch(e){}
+  finally{setTimeout(()=>{skipBusy=false;},1500);}
+}
+
+$('mAccept').addEventListener('click',acceptInvite);
+$('mDecline').addEventListener('click',cancelInvite);
+$('mSecretBtn').addEventListener('click',confirmSecret);
+$('mSecret').addEventListener('keydown',e=>{if(e.key==='Enter')confirmSecret();});
+$('mGuessBtn').addEventListener('click',submitMatchGuess);
+$('mGuess').addEventListener('keydown',e=>{if(e.key==='Enter')submitMatchGuess();});
+$('mForfeit').addEventListener('click',forfeitWin);
+$('mLeave').addEventListener('click',leaveMatch);
+$('mClose').addEventListener('click',finishClose);
+$('mHide').addEventListener('click',()=>{$('matchView').classList.add('hidden');$('matchBanner').classList.remove('hidden');});
+$('mOpen').addEventListener('click',()=>{$('matchView').classList.remove('hidden');$('matchBanner').classList.add('hidden');});
+$('mChat').addEventListener('click',()=>{if(curMatchId)openChatCol(db.collection('matches').doc(curMatchId).collection('chat'),'دردشة المباراة');});
 $('addFriendBtn').addEventListener('click',sendFriendRequest);
 $('friendIdInput').addEventListener('keydown',e=>{if(e.key==='Enter')sendFriendRequest();});
 $('copyId').addEventListener('click',copyMyId);
@@ -201,7 +479,7 @@ if(configured){
   auth.onAuthStateChanged(async user=>{
     if(unsubProfile){unsubProfile();unsubProfile=null;}
     if(unsubLeader){unsubLeader();unsubLeader=null;}
-    if(unsubFriends){unsubFriends();unsubFriends=null;}friendDocs=[];peopleCache={};
+    if(unsubFriends){unsubFriends();unsubFriends=null;}friendDocs=[];peopleCache={};closeChat();closeMatch();dismissed={};
     if(!user){currentUser=null;profile=null;$('password').value='';showAuth();return;}
     currentUser=user;
     try{
